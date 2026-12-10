@@ -8,6 +8,7 @@ Sitio estático (HTML + CSS + JS, sin build), publicado en GitHub Pages. La raí
 (raíz del repo)
 ├── index.html                              # Inicio: "Fisioterapia en Zapopan, Guadalajara"
 ├── fisioterapia-deportiva/index.html       # /fisioterapia-deportiva/
+├── fisioterapia-para-bailarines/index.html # /fisioterapia-para-bailarines/ (Andrea fue bailarina)
 ├── masaje-terapeutico/index.html           # /masaje-terapeutico/
 ├── presoterapia-y-electroterapia/index.html
 ├── precios/index.html                      # Sesiones + paquetes Amateur / Profesional / Elite
@@ -30,6 +31,8 @@ el teléfono, el menú o el footer, cámbialo en **todas** las páginas (Ctrl+Sh
 estilos. Usa un servidor local: `npx serve .` (o la extensión Live Server de VS Code) dentro de esta carpeta.
 
 ## Pendientes (busca `PENDIENTE` con Ctrl+Shift+F)
+
+0. **Bailarines:** en `fisioterapia-para-bailarines/index.html`, agregar qué estilo(s) bailó Andrea y cuántos años.
 
 Se quitó todo el texto de ejemplo visible (`[CÉDULA]`, `[BIO]`, testimonios falsos, etc.): Google y los
 pacientes lo veían. Lo que falta quedó como comentario HTML, invisible en la página:
