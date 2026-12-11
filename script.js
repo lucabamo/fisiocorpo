@@ -1,4 +1,4 @@
-// FisioCorpo — interacciones mínimas
+// Fisiocorpo — interacciones mínimas
 (function () {
   document.documentElement.classList.add('js');
 

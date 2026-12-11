@@ -1,4 +1,4 @@
-# FisioCorpo: sitio web (fisiocorpo.com)
+# Fisiocorpo: sitio web (fisiocorpo.com)
 
 Sitio estático (HTML + CSS + JS, sin build), publicado en GitHub Pages. La raíz del repositorio es la raíz del sitio.
 
@@ -56,7 +56,7 @@ pacientes lo veían. Lo que falta quedó como comentario HTML, invisible en la p
 5. **Fotos** (WebP, < 300 KB, con `width`/`height`):
    - `assets/consultorio.webp` 1200×1200: hero del inicio (hay un comentario con el `<img>` listo).
    - `assets/andrea.webp` 800×1000: Sobre mí (comentario listo).
-   - Galería: crea una sección con 3 fotos reales del consultorio (`alt` descriptivo, p. ej. "Camilla de fisioterapia en FisioCorpo, Zapopan").
+   - Galería: crea una sección con 3 fotos reales del consultorio (`alt` descriptivo, p. ej. "Camilla de fisioterapia en Fisiocorpo, Zapopan").
 6. **Testimonios:** usa reseñas reales (de Google) con permiso. No inventes reseñas ni agregues `aggregateRating`:
    Google lo considera spam en negocios locales.
 

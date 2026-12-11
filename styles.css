@@ -1,4 +1,4 @@
-/* ===== FisioCorpo — estilos ===== */
+/* ===== Fisiocorpo — estilos ===== */
 :root{
   --purple-900:#26123f;
   --purple-800:#3b1f63;
@@ -418,3 +418,22 @@ address{font-style:normal;margin-bottom:1.5rem;line-height:1.8}
 .prose .session__desc{font-size:.93rem}
 .session__name{margin:0 0 .3rem}
 @media (max-width:899px){.hero__visual{max-width:320px}}
+
+/* Separación del botón "Agenda tu valoración" respecto a la lista de credenciales */
+.about__cta{margin:2rem 0 0}
+
+/* === Fotos del consultorio y la clínica === */
+.fotos{display:grid;gap:1.25rem;margin-bottom:2.5rem}
+.fotos:last-child{margin-bottom:0}
+.fotos__titulo{font-size:1.15rem;color:var(--purple-800);margin:0 0 1rem;display:flex;align-items:center;gap:.6rem}
+.fotos__titulo::before{content:"";width:28px;height:3px;border-radius:3px;background:var(--purple-500)}
+.foto{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--lavender-200)}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.foto figcaption{padding:.8rem 1rem;font-size:.92rem;color:var(--muted)}
+@media (min-width:640px){.fotos{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.fotos--3{grid-template-columns:repeat(3,1fr)}}
+.fotos--2{max-width:760px;margin-inline:auto}
+.entrada{display:flex;gap:1rem;align-items:center;margin:0 0 1.5rem;padding:.8rem;background:var(--lavender-100);border-radius:var(--radius)}
+.entrada img{width:96px;height:120px;flex:none;object-fit:cover;border-radius:12px}
+.entrada figcaption{font-size:.92rem;color:var(--muted)}
+.entrada figcaption strong{color:var(--purple-800)}
