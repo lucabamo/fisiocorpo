@@ -106,6 +106,7 @@
           "closes": "14:00"
         }
       ],
+      "foundingDate": "2022-02",
       "founder": {
         "@id": "https://fisiocorpo.com/#andrea"
       },
@@ -149,6 +150,38 @@
       "name": "Andrea Lara",
       "jobTitle": "Fisioterapeuta",
       "knowsAbout": ["Fisioterapia deportiva", "Fisioterapia de la danza", "Masaje terapéutico", "Presoterapia", "Electroterapia"],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad del Valle de México"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Cédula profesional de Licenciatura en Fisioterapia",
+          "credentialCategory": "Cédula profesional",
+          "identifier": "13251030",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "Dirección General de Profesiones, SEP"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Diplomado en Razonamiento Clínico",
+          "credentialCategory": "Diplomado",
+          "dateCreated": "2025",
+          "recognizedBy": [
+            {
+              "@type": "GovernmentOrganization",
+              "name": "Secretaría de Salud"
+            },
+            {
+              "@type": "MedicalOrganization",
+              "name": "Instituto Nacional de Neurología y Neurociencia"
+            }
+          ]
+        }
+      ],
       "worksFor": {
         "@id": "https://fisiocorpo.com/#negocio"
       }
@@ -290,7 +323,8 @@
             <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Atención 1 a 1</li>
             <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Plan de ejercicios a tu medida</li>
             <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Sesiones desde $500</li>
-            <!-- PENDIENTE: cuando la tengas, agrega: <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Cédula profesional 0000000</li> -->
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>7 años de experiencia</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Cédula profesional 13251030</li>
           </ul>
         </div>
         <div class="hero__visual" aria-hidden="true">
@@ -366,17 +400,16 @@
         <div class="about__copy reveal">
           <p class="eyebrow">Sobre mí</p>
           <h2>Hola, soy Andrea Lara</h2>
-          <p>Soy fisioterapeuta y fundadora de FisioCorpo. Antes de dedicarme a la fisioterapia fui bailarina, así que conozco de primera mano lo que la danza le exige al cuerpo; por eso una parte importante de mi trabajo es la <a href="/fisioterapia-para-bailarines/">fisioterapia para bailarines</a>.</p>
+          <p>Soy fisioterapeuta egresada de la Universidad del Valle de México, con 7 años de experiencia, y en febrero de 2022 fundé FisioCorpo. Antes de dedicarme a la fisioterapia fui bailarina, así que conozco de primera mano lo que la danza le exige al cuerpo; por eso una parte importante de mi trabajo es la <a href="/fisioterapia-para-bailarines/">fisioterapia para bailarines</a>.</p>
           <p>En cada consulta escucho tu historia, reviso cómo te mueves y armo un tratamiento pensado para tu cuerpo, tu deporte y tu rutina.</p>
           <p>Mi objetivo no es solo que hoy te sientas mejor: es que entiendas qué le pasa a tu cuerpo y tengas las herramientas para mantenerte fuerte y sin dolor a largo plazo.</p>
-          <!-- PENDIENTE: datos de Andrea. Cuando los tengas, descomenta y llena:
           <ul class="creds">
-            <li><strong>Licenciatura:</strong> Licenciatura en Fisioterapia, UNIVERSIDAD</li>
-            <li><strong>Cédula profesional:</strong> 0000000</li>
-            <li><strong>Especialidad / diplomados:</strong> ...</li>
-            <li><strong>Experiencia:</strong> X años atendiendo pacientes</li>
+            <li><strong>Licenciatura:</strong> Fisioterapia, Universidad del Valle de México</li>
+            <li><strong>Cédula profesional:</strong> 13251030</li>
+            <li><strong>Diplomado:</strong> Razonamiento Clínico, Secretaría de Salud e Instituto Nacional de Neurología y Neurociencia (2025)</li>
+            <li><strong>Congresos y conferencias:</strong> Participación en el Congreso UNE de Terapia Física y Cultura Física (2025) y en la conferencia IPETH 2025 “Traumatología desde la fisioterapia: ciencia, función y calidad de vida”</li>
+            <li><strong>Experiencia:</strong> 7 años atendiendo pacientes; FisioCorpo abrió en febrero de 2022</li>
           </ul>
-          -->
           <p><a class="btn btn--ghost" href="#agendar">Agenda tu valoración</a></p>
         </div>
       </div>
@@ -441,7 +474,35 @@
       </div>
     </section>
 
-    <!-- TESTIMONIOS: se quitaron los ejemplos. Cuando tengas reseñas reales (p. ej. de Google, con permiso), ver README. -->
+    <!-- TESTIMONIOS: reseñas reales de Google Maps, transcritas tal cual. Sin schema Review/AggregateRating (ver README). -->
+    <section class="section section--dark" id="testimonios">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--light">Reseñas de Google</p>
+          <h2>Lo que la gente dice</h2>
+          <p>Opiniones reales de pacientes en Google Maps.</p>
+        </div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <p class="quote__stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote><p>Andrea es muy profesional, llena de conocimientos además de que hace sentir muy cómodo y tiene un lugar de trabajo muy pulcro, hace amena la sesión y lo más importante te ayuda a mejorar de forma notoria en cada sesión.</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">J</span><span>Juan Garfias<small>Reseña en Google · hace 24 semanas</small></span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <p class="quote__stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote><p>Súper profesional y humana. Con ella me rehabilité en una operación de rodilla y una fractura de tobillo. Gracias por todo Andy.</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">D</span><span>Daniela Treviño<small>Reseña en Google · hace 43 semanas</small></span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <p class="quote__stars" aria-label="5 de 5 estrellas">★★★★★</p>
+            <blockquote><p>Andy es la más profesional, siempre se está capacitando y se toma muy en serio su trabajo.</p><p>Hace años tuve un esguince fuerte en mi tobillo, y toda mi recuperación fue gracias a ella, estuve asistiendo a rehabilitación y mejoré al cien por ciento, tan así que ya no recuerdo cuál fue el “tobillo malo” porque ahora me encuentro al cien, entreno como antes lo hacía.</p><p>Hace poco tuve un dolor muy fuerte en mi espalda que se derivó por ejercicio y estrés, busqué a Andy y literalmente al día siguiente estaba como nueva.</p><p>Es sumamente profesional, atenta, puntual y responsable. Mi fisio de confianza 💜</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">A</span><span>Andrea Bella<small>Reseña en Google · 28 oct 2025</small></span></figcaption>
+          </figure>
+        </div>
+        <!-- RESEÑAS: si tienes el enlace directo a las reseñas de tu Perfil de Google Business, reemplaza este href -->
+        <p class="center reveal"><a class="btn btn--light btn--lg" href="https://www.google.com/maps/search/?api=1&amp;query=FisioCorpo+by+Andrea+Lara,+Calle+San+Juan+Bosco+1332,+Zapopan,+Jalisco" target="_blank" rel="noopener">Ver todas las reseñas en Google Maps</a></p>
+      </div>
+    </section>
 
     <!-- AGENDAR -->
     <section class="section section--tint" id="agendar">
@@ -578,6 +639,8 @@
           <li><a href="/fisioterapia-para-bailarines/">Fisioterapia para bailarines</a></li>
           <li><a href="/masaje-terapeutico/">Masaje terapéutico</a></li>
           <li><a href="/presoterapia-y-electroterapia/">Presoterapia y electroterapia</a></li>
+          <li><a href="/dolor-de-espalda/">Dolor de espalda y cuello</a></li>
+          <li><a href="/rehabilitacion-de-lesiones/">Rehabilitación de lesiones</a></li>
           <li><a href="/precios/">Precios y paquetes</a></li>
         </ul>
       </div>
@@ -599,8 +662,7 @@
       </div>
     </div>
     <div class="container footer__bottom">
-      <!-- PENDIENTE: agregar "· Cédula profesional 0000000" cuando la tengas -->
-      <p>© <span id="year">2026</span> FisioCorpo by Andrea Lara</p>
+      <p>© <span id="year">2026</span> FisioCorpo by Andrea Lara · Cédula profesional 13251030</p>
       <p><a href="#top">Volver arriba ↑</a></p>
     </div>
   </footer>

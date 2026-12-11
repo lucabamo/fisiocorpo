@@ -131,6 +131,11 @@ p{margin:0 0 1em}
 .quote::before{content:"“";position:absolute;top:-.2rem;right:1.2rem;font-family:Georgia,serif;font-size:5rem;color:var(--lavender-300);opacity:.35;line-height:1}
 .quote blockquote{margin:0 0 1.2rem;font-size:1.02rem;color:#fff}
 .quote figcaption{display:flex;align-items:center;gap:.7rem;color:var(--lavender-200);font-weight:600;font-size:.92rem}
+.quote__stars{margin:0 0 .8rem;color:#f5b301;font-size:1.1rem;letter-spacing:.12em;line-height:1}
+.quote blockquote p{margin:0 0 .7rem}
+.quote blockquote p:last-child{margin-bottom:0}
+.quote figcaption small{display:block;font-weight:400;font-size:.8rem;color:var(--lavender-300)}
+#testimonios .quotes{margin-bottom:2.4rem}
 .avatar{width:40px;height:40px;border-radius:50%;background:var(--lavender-300);color:var(--purple-900);display:grid;place-items:center;font-weight:800;font-size:.75rem;flex:none}
 
 /* Agendar */
